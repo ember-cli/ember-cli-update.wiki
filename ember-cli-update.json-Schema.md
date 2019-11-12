@@ -1,9 +1,13 @@
 ```ts
 interface BlueprintConfig {
   /**
-    Is this the initial project blueprint (e.g. `ember new` or `ember addon`)?
+    A base blueprint is the blueprint you started your project with.
+    This could be the ember app blueprint, or a custom blueprint like libkit.
+    If this is missing or false, it is a partial blueprint, like the changes
+    you get when installing an ember addon like ember-cli-mirage.
   */
-  isRoot: boolean;
+  isBaseBlueprint?: boolean;
+
   /**
     The name of the blueprint to be ran.
   */
