@@ -27,9 +27,10 @@ interface BlueprintConfig {
   version: string;
 
   /**
-    The path the blueprint is ran from.
+    The path inside your project to run in. Think deeply nested
+    component generators. Missing means project root.
   */
-  rootPath: string;
+  cwd?: string;
 
   /**
     The blueprint command line options.
