@@ -1,4 +1,7 @@
 ```ts
+/**
+  This lives at config/ember-cli-update.json by default.
+*/
 interface BlueprintConfig {
   /**
     A base blueprint is the blueprint you started your project with.
