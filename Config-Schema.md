@@ -48,9 +48,7 @@ interface BlueprintConfig {
       `--no-welcome` should be expanded to `--welcome=false` so that
       a codemod with a requirement of `{ "welcome": false }` can match it.
     */
-    named?: {
-      [key: string]: any;
-    };
+    [key: string]: any;
   }
 }
 ```
