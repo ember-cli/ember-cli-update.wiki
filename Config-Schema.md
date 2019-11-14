@@ -38,17 +38,12 @@ interface BlueprintConfig {
   cwd?: string;
 
   /**
-    The blueprint command line options.
+    All options should be normalized to match any codemod requirements.
+    The work to normalise them might not be done at first, so users
+    writing the CLI commands are expected to do it. For example,
+    `--no-welcome` should be expanded to `--welcome=false` so that
+    a codemod with a requirement of `[ "--welcome=false" ]` can match it.
   */
-  options?: {
-    /**
-      All options should be normalized to match any codemod requirements.
-      The work to normalise them might not be done at first, so users
-      writing the CLI commands are expected to do it. For example,
-      `--no-welcome` should be expanded to `--welcome=false` so that
-      a codemod with a requirement of `{ "welcome": false }` can match it.
-    */
-    [key: string]: any;
-  }
+  options?: string[];
 }
 ```
