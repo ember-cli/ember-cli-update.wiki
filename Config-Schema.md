@@ -37,14 +37,14 @@ interface BlueprintConfig {
   */
   options?: {
     /**
-      The positional arguments to pass to the blueprint.
-    */
-    positional?: string[];
-    /**
-      The named arguments to pass into the blueprint.
+      All options should be normalized to match any codemod requirements.
+      The work to normalise them might not be done at first, so users
+      writing the CLI commands are expected to do it. For example,
+      `--no-welcome` should be expanded to `--welcome=false` so that
+      a codemod with a requirement of `{ "welcome": false }` can match it.
     */
     named?: {
-      [key: string]: string;
+      [key: string]: any;
     };
   }
 }
