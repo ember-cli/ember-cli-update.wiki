@@ -22,7 +22,12 @@ interface BlueprintConfig {
   package: string;
 
   /**
-    The version of the package above to use. 
+    Target a blueprint on your local filesystem, monorepo or otherwise.
+  */
+  location?: string;
+
+  /**
+    The version of the blueprint used for diffing. 
   */
   version: string;
 
