@@ -28,6 +28,12 @@ interface BlueprintConfig {
     version: string;
 
     /**
+      The location of a codemods manifest if there are codemods
+      associated with this blueprint.
+    */
+    codemodsUrl?: string;
+
+    /**
       The blueprints in the package. Can be a default blueprint having
       the same name as the package, or a named blueprint like component
       generators.
