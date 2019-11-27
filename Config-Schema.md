@@ -62,7 +62,10 @@ interface BlueprintConfig {
         Specify a base blueprint. If you have a partial project blueprint,
         this will be the base to use when resetting.
       */
-      inherits?: string;
+      inherits?: {
+        package: string;
+        blueprint: string;
+      };
 
       /**
         All options should be normalized to match any codemod requirements.
