@@ -59,15 +59,6 @@ interface BlueprintConfig {
       codemodsUrl?: string;
 
       /**
-        Specify a base blueprint. If you have a partial project blueprint,
-        this will be the base to use when resetting.
-      */
-      inherits?: {
-        package: string;
-        blueprint: string;
-      };
-
-      /**
         All options should be normalized to match any codemod requirements.
         The work to normalise them might not be done at first, so users
         writing the CLI commands are expected to do it. For example,
