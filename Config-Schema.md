@@ -38,6 +38,7 @@ interface BlueprintConfig {
         This could be the ember app blueprint, or a custom blueprint like libkit.
         If this is missing or false, it is a partial blueprint, like the changes
         you get when installing an ember addon like ember-cli-mirage.
+        There must be one base blueprint at all times.
       */
       isBaseBlueprint?: boolean;
 
