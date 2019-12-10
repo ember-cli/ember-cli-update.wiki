@@ -1,5 +1,7 @@
 Welcome to the ember-cli-update wiki!
 
+[[Getting Started]]
+
 [[Blueprint Config Schema|Config Schema]]
 
 ### Command Reference
