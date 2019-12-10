@@ -1,0 +1,24 @@
+For an existing app or addon, you first need a starting config to track ember-cli changes.
+
+`ember-cli-update bootstrap`
+
+This will give you a starting point for future change tracking. It detects your current version of the ember-cli blueprint. After this change, you don't need to worry about updating your ember-cli package version in your package.json, because ember-cli-update now uses the config instead to get the version.
+
+Now if you have any addons with default blueprints that you want to track, you can save their initial state.
+
+`ember-cli-update save ember-cli-mirage --from 0.4.15`
+
+Now when you run `ember-cli-update`, you will get a prompt for which blueprint to update.
+
+You can install new addons with their blueprint state stored.
+
+`ember-cli-update install ember-cli-deploy`
+
+You can also init partial blueprints that sprinkle additional boilerplate on top of your project.
+
+`ember-cli-update init -b ember-extra-blueprint`
+`ember-cli-update init -b ember-a11y-blueprint`
+
+Now when these blueprints are tweaked upstream, you can keep them in sync just like you would with ember-cli or addon changes.
+
+All of this will generate a config with schema version 0. This is because the [RFC](https://github.com/emberjs/rfcs/pull/477) is not merged yet, and the schema is subject to change before version 1. Please be aware that you may have to manually tweak the config to get it compatible with version 1.
