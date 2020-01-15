@@ -57,7 +57,7 @@ interface BlueprintConfig {
         The location of a codemods manifest if there are codemods
         associated with this blueprint.
       */
-      codemodsUrl?: string;
+      codemodsSource?: string;
 
       /**
         All options should be normalized to match any codemod requirements.
