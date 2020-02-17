@@ -54,6 +54,12 @@ interface BlueprintConfig {
       cwd?: string;
 
       /**
+        An output repository of changes over time. Useful for
+        comparing without generating your own diff.
+      */
+      outputRepo?: string;
+
+      /**
         The location of a codemods manifest if there are codemods
         associated with this blueprint.
       */
