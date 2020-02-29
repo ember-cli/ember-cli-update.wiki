@@ -8,5 +8,6 @@ Welcome to the ember-cli-update wiki!
 
 * [[Bootstrap|Bootstrap Command]]
 * [[Init|Init Command]]
+* [[Reset|Reset Command]]
 * [[Install|Install Command]]
 * [[Save|Save Command]]
