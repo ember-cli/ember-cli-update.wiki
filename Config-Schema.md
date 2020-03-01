@@ -6,7 +6,7 @@ interface BlueprintConfig {
   /**
     Keep track of incompatible schema changes.
   */
-  schemaVersion: number;
+  schemaVersion: string;
 
   /**
     A package is a collection of blueprints from a single source.
