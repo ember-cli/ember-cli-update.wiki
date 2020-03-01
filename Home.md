@@ -11,4 +11,5 @@ Welcome to the ember-cli-update wiki!
 * [[Reset|Reset Command]]
 * [[Install|Install Command]]
 * [[Save|Save Command]]
+* [[Compare|Compare Command]]
 * [[Stats|Stats Command]]
