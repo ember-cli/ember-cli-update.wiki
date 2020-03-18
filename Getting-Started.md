@@ -31,8 +31,4 @@ You will need to resolves the conflicts between this blueprints and what you alr
 
 Now when these blueprints are tweaked upstream, you can keep them in sync just like you would with ember-cli or addon changes.
 
-All of this will generate a config with schema version 0. This is because the [RFC](https://github.com/emberjs/rfcs/pull/477) is not merged yet, and the schema is subject to change before version 1. Please be aware that you may have to manually tweak the config to get it compatible with version 1.
-
-These new features are set up so that you need to opt-in to getting the new config. Existing users that run `ember-cli-update` by itself won't get the config yet. This will change once the RFC lands. Everyone will get the config on first run.
-
 Some of the commands do excess network and disk IO. This is OK for now. Fixing bugs is a bigger priority.
